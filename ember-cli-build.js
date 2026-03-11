@@ -13,6 +13,18 @@ module.exports = function (defaults) {
         DEPRECATE_STORE_EXTENDS_EMBER_OBJECT: false,
       },
     },
+    autoImport: {
+      webpack: {
+        module: {
+          rules: [
+            {
+              test: /\.(png|webp)$/,
+              type: 'asset/resource',
+            },
+          ],
+        },
+      },
+    },
     // Add options here
   });
 
